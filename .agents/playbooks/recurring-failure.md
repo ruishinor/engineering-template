@@ -8,4 +8,6 @@ Use when a failure family recurs, an operation has an ambiguous result, or work 
 4. **Correct.** Reproduce the smallest meaningful case, apply a targeted fix and run affected checks. Avoid blind sleeps, weaker assertions and retries with no changed premise. Use a wider non-aborting suite only if it materially reduces further failures.
 5. **Resume.** Reconcile checks and remote state, then continue useful independent work if still blocked. Record the mechanism, correction, observed result and a short recurrence-prevention lesson. Change standing rules only if this pattern is general and the remedy is proportionate.
 
+If an intermittent CI failure passes in isolation, compare the same inputs on the affected runner and under the failing suite or load. Preserve the first failure, runner configuration and evidence in the job output even if the trace is inaccessible. Keep traces on failure by default for repeated runs. When a test simulates a failure, assert that the simulation actually ran before interpreting the product result.
+
 Rollback or destructive recovery requires the applicable authorization and a verified recovery path. A private archive is access-controlled storage outside the agent-visible checkout, not merely an ignored directory.
