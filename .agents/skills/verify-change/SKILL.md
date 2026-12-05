@@ -20,4 +20,8 @@ Preserve meaningful functional and security assertions. Use test-first where pra
 
 Before the first push, trace relevant canonical inputs through consumers and test families. On failure, obtain the first failed step and logs; examine related consumers before editing. Use the recurring-failure playbook if the same family repeatedly fails.
 
+When changing a shared contract, search for both its identifiers and old values in scripts, fixtures, stubs, generators and workflows as well as application code. If tooling can cheaply list unchanged consumers, use that output to guide review. Check indirect consumers and keep test doubles or probes tied to the real contract where practical.
+
+When changing test concurrency, compare the same suite and runner class at the old and proposed settings. Record failures, slowest-test headroom, elapsed time and total runner time. Isolate fixture setup from parallel tests. If jobs are split, keep a stable required result that fails when any applicable job fails or is unexpectedly skipped.
+
 Record actual commands or run links, tested revision/inputs, outcomes, limits and review scope once. A screenshot, automated scan, green badge or self-review alone cannot certify usability, security or independent acceptance. Report no findings when none are supported; do not manufacture defects.
