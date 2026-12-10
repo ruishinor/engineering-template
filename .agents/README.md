@@ -12,6 +12,8 @@ Read [AGENTS.md](../AGENTS.md) and the [checkpoint](../docs/checkpoint.md) first
 
 Use the [recurring-failure playbook](playbooks/recurring-failure.md) only when the same failure family recurs or a write outcome is ambiguous. Keep a single canonical copy of each skill.
 
+For public websites or public-facing application routes, use the optional [SEO and discoverability task input](playbooks/seo-discoverability.md) when planning, qualifying or maintaining search visibility. It is not a sixth skill or a mandatory check for private/internal projects.
+
 ## Discovery
 
 The skills follow the [Agent Skills format](https://agentskills.io/specification). `.agents/skills/` is a supported project location in compatible hosts, including Codex and supported GitHub Copilot clients. Check the actual client and version before relying on automatic discovery. Metadata can be discovered first, with instructions retrieved when relevant. The Copilot instruction bridge points to the same repository rules.
