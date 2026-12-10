@@ -32,6 +32,10 @@ Use least privilege and synthetic test data by default. Never commit credentials
 
 Use common conversational English (or natural local language) in user-facing text. Say what happened, what the person can do, and what they need to know. Avoid clinical/audit language and unnecessary scrolling; show detail on demand. Retain important safety, privacy and accessibility information.
 
+## Research confidentiality
+
+Research is confidential by default, including source registers, comparative assessments, experiments, transcripts, archives and unpublished findings. Public source material does not make the resulting analysis public. Before any write or publication, verify the destination repository visibility, authorized audience and relevant publication surfaces. If private access cannot be verified, do not publish the research; preserve it in approved restricted storage and report the blocker privately. Public repositories may contain explicitly approved public documentation and implementation, not confidential research or incident evidence. Check PRs, issues, artifacts, logs, releases, generated output and hosting; gitignore, robots.txt and unlisted URLs are not access controls. Explicit owner approval is required to release specific research. Do not delete history or disclose research to remediate exposure without a controlled, authorized procedure.
+
 ## Merge and release
 
 Respect the project's actual permissions and required checks. A merge is not a deployment. Use GitHub CI for routine changes; request a preview only for a useful consolidated review. Production requires a validated milestone, significant application change or explicit approval. Ask before routine production promotion. Respect provider quota holds; do not repeatedly retry or change billing without approval. Do not deploy this governance template. See [Ship](.agents/skills/ship-change/SKILL.md) for release verification and rollback boundaries.
